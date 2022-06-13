@@ -1,6 +1,6 @@
 ## 🔬 Analyseren 
 
-Ik ben begonnen met het gebruiken van de methode MoSCWow
+Ik ben begonnen met het gebruiken van de methode MoSCow
 
 Must have:
 
