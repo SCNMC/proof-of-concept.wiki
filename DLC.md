@@ -89,8 +89,9 @@ Als laatste ben ik een crud formulier gaan bouwen waar je de events kan zien als
 
 ## 🖥️ Integreren 
 
+Integren heb ik gedaan met Heroku. Ik heb deze repo gekoppeld met heroku en deze deployed!
 
 
 
 ## ✅ Testen  
-
+Ik Heb voornamelijk issues gehad met het testen van mijn crud formulier. Dit is nog steeds een work in progress die ik zal blijven testen totdat het werkt.
