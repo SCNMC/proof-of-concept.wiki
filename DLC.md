@@ -30,8 +30,15 @@ Wont have
 Ik ben begonnen met het schetsen op papier. Hier heb ik een paar ontwerpen gemaakt. Ik heb alle paginas geschets die ik nodig heb voor dit project. Hierna heb ik voor mijzelf user stories geschreven om een idee te hebben wat ik wil bereiken met de paginas. Eenmaal klaar met de user stories ben ik een wireflow gaan maken met de verschillende processen die de gebruiker doorloopt wanneer hij/zij gebruik maakt van de website. 
 Vervolgens ben ik de schetsen digitaal gaan uitwerken. Ik heb een paar variaties gemaakt zodat ik keuze heb op verschillende designs. Daarna ben ik de browser alvast gaan bouwen. Ik heb ervoor gekozen om ook in de browser te gaan designen door steeds kleine variaties uit te proberen en zo op een mooi design te komen.  
 
-### Schetsen , user stories & wireflows:
+### User stories:
 
+- Als gebruiker wil ik een pagina waar ik informatie kan vinden over we love web events.
+- Als gebruiker wil ik een een detailpagina zien met meer informatie over een specifieke event.
+- Als gebruiker wil ik een volledige overzicht hebben van alle events.
+- Als beheerder wil ik events kunnen toevoegen op de pagina.
+
+
+### Activity diagrams:
 
 
 
