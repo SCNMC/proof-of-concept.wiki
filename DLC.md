@@ -47,6 +47,42 @@ Vervolgens ben ik de schetsen digitaal gaan uitwerken. Ik heb een paar variaties
 
 ## ⚒️ Bouwen 
 
+Ik ben begonnen met het installeren van al mijn dependecies. Ik heb gebruik gemaakt van Express, ejs, node-fetch, nodemon en bodyParser. Daarnaast heb ik voor de data gebruik gemaakt van de we love web api. Hierin heb ik content toegevoegd door gebruik te maken van thunderclient. 
+
+De overzichtspagina die ik heb gebouwd bestaat uit:
+- Header / nav
+- Hero section
+- Introduction 
+- Instructions 
+- Next events (Deze section klikt door naar de detailpage)
+- Upcoming events (Deze section klikt door naar de detailpage)
+- Footer 
+
+Ik heb de overzichtspagina gemaakt in de huisstijl van FDND. Dit heb ik gedaan door de styleguide te volgen van FDND. Ik heb voornamelijk voor deze pagina de kleurcombinatie purple on blue gebruikt, een blauwe achtergrond met paarse text. Voor de kaartjes van de events heb ik de kleurcombinatie blue on purple gebruikt wat inhoud dat de kaarten een paarse achtergrond hebben met blauwe text.
+
+Wanneer je op een kaartje klikt zul je naar de detailpagina gebracht worden van dat evenement. De detailpagina bestaat uit:
+
+- Header/nav
+- Hero section
+- Info we love web event 
+- Datum, tijd en locatie 
+- Interresante events
+- Footer 
+
+
+Ik heb voor deze pagina dezelfde kleurcombinatie gebruikt als die van de overzichtspagina. Wel heb ik de layout anders ingedeeld door de informatie over het event en de datum en tijd info naast elkaar te zetten. Bovenin de nav zit een button voor een volledige overzicht van alle events. Deze button gaat naar de volledige agenda voor alle we love web events.
+
+De agenda pagina bestaat uit:
+
+- Header/ nav
+- Titel 
+- Overzicht van alle events 
+- Footer
+
+Voor deze pagina heb ik de kleurencombinatie green on blue en blue on green gebruikt. Ook heb ik gebruik gemaakt van wit voor de titel van deze pagina. Deze pagina heeft een blauwe achtergond met witte tekst voor de titel. Daarnaast hebben de kaartjes voor de events een groene achtergrond met blauwe text. 
+
+Als laatste ben ik een crud formulier gaan bouwen waar je de events kan zien als beheerder en kan toevoegen, aanpassen en verwijderen. Ik ben begonnen met het ophalen van alle events en die heb ik in een overzicht bij elkaar gezet. Vervolgens heb ik een formulier gemaakt waarin je events kan toevoegen aan de api. Het is nu nog een work in progress omdat ik kleine problemen heb ondervonden waardoor de formulier wel de body meegeeft maar niet word toegevoegd aan de api.
+
 
 
  
