@@ -29,4 +29,20 @@ images nemen een grote hoeveelheid aan data in. Tegenwoordig bestaan er next gen
 
 Als dit word toegepast kan dit 0.2s besparen
 
+## Deze pagina scoort goed op
+- FCP (First Contentful Paint)
+   FCP meet hoe lang het duurt voor de browser om het eerste deel van de DOM content te renderen nadat een een gebruiker navigeert naar jou pagina. Images, non-white <canvas> elements, and SVGs worden gezien als DOM content. Met een tijd van 1.9 sec kan dit vele malen sneller. De volgende dingen kunnen gedaan worden om dit te verbeten:
+
+- SI ( Speed index)
+SI oftewel speed index meet hoe snel de content visueel zichtbaar is tijdens de page loading.
+
+- LCP (Largest Contentful Paint)
+Largest Contentful Paint marks the time at which the largest text or image is painted. Larges Contentful Paint meet de tijd wanneer de grootste text of image zichtbaar is. 
+
+- TTI (Time to Interactive)
+Time to Interactive geeft de tijd aan wanneer de paginas die je bezoekt interacief is. 
+
+- TBT (Total Blocking Time)
+Total Blocking Time rekent de tijd tussen de FCP en TTI. Het meet de tijd hoelang het duurt voordat er gereageerd word op de input van de gebruiker. Denk hieraan aan muisklicks, screen taps en keyboard taps. Met een score van 0 ms heeft deze pagina een snelle TBT.
+
 
